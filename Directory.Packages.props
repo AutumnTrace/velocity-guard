@@ -23,7 +23,7 @@
 
   <ItemGroup Label="Redis and resilience">
     <PackageVersion Include="Polly.Extensions" Version="8.9.1" />
-    <PackageVersion Include="StackExchange.Redis" Version="3.4.35" />
+    <PackageVersion Include="StackExchange.Redis" Version="3.5.0" />
   </ItemGroup>
 
   <ItemGroup Label="Observability">
